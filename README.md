@@ -10,14 +10,14 @@ This repository contains the code used to run the synthetic control and regressi
 
 ```
 code/
- ├ 1_ATT_calculation.ipynb
+ ├ 1_ATT__calculation.ipynb
  ├ 2_1_Fig1.ipynb
  ├ 2_2_Fig2.ipynb
  ├ 2_3_Fig3.ipynb
  ├ 2_4_Fig4.ipynb
- ├ 3_1_Robustness_check_placebo.ipynb
- ├ 3_2_Robustness_check_diff_control.ipynb
- └ 3_3_Robustness_check_LOO.ipynb
+ ├ 3_1_Robustness_check(Placebo_3).ipynb
+ ├ 3_2_Robustness_check(Diff_Cont).ipynb
+ └ 3_3_Robustness_check(LOO).ipynb
 
 README.md
 ```
